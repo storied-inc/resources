@@ -1,0 +1,32 @@
+# Storied Resources
+
+Operating standards from Storied. Built to be installed, adapted, and credited.
+
+Each one is a working file rather than a whitepaper: something you paste into the tool you already use, keep where your standards live, and reword until it sounds like you. Published because a standard only compounds when the other people drafting alongside you are working from the same page.
+
+## The standards
+
+| Standard | What it does |
+|---|---|
+| [**Quiet Confidence**](https://github.com/storied-inc/quiet-confidence) | The GP register, written down. Reads correspondence before you send it and hands back the moves you didn't need. Field guide, paste prompt, Claude skill, and a ChatGPT build kit |
+| [**Anti-AI Slop**](https://github.com/storied-inc/anti-ai-slop) | A standing instruction file for AI writing tools. Names the patterns that make output read as machine-generated, including the structural tells that survive a normal edit |
+
+Each lives in its own repository so it carries its own version history, its own issues, and its own license.
+
+## Why Storied publishes these
+
+Storied builds narrative operating systems: the language a company runs on, treated as infrastructure rather than decoration. These are layers of that work, released whole rather than described.
+
+The reason to publish rather than keep them is the same reason to write them down at all. A standard is worth more when everyone at the table has read it, and the fastest way there is to hand someone the standard rather than the corrections.
+
+## License
+
+Everything here and in the linked repositories is [CC BY 4.0](LICENSE). Use it, adapt it, fold it into your own standards. Attribution is required by the license and takes one line.
+
+---
+
+**Storied AI** runs Storied's narrative method inside Claude, so you can reach for it in the flow of work. [storiedinc.com](https://storiedinc.com)
+
+© 2026 Get Storied, Inc. Storied® is a registered mark and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
+
+*Michael Margolis · [Storied](https://storiedinc.com)*
