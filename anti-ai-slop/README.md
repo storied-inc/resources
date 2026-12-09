@@ -10,6 +10,6 @@ The file you're probably looking for is [`anti-ai-slop.md`](https://github.com/s
 https://raw.githubusercontent.com/storied-inc/anti-ai-slop/main/anti-ai-slop.md
 ```
 
-Nothing was removed. The standard is at v1.1 there, now under a proper [CC BY 4.0](https://github.com/storied-inc/anti-ai-slop/blob/main/LICENSE) license.
+Nothing was removed. The standard lives there with the rest of the starter kit, under a proper [CC BY 4.0](https://github.com/storied-inc/anti-ai-slop/blob/main/LICENSE) license.
 
 *Michael Margolis · [Storied](https://storiedinc.com)*

@@ -9,7 +9,7 @@ Each one is a working file rather than a whitepaper: something you paste into th
 | Standard | What it does |
 |---|---|
 | [**Quiet Confidence**](https://github.com/storied-inc/quiet-confidence) | The GP register, written down. Reads correspondence before you send it and hands back the moves you didn't need. Field guide, paste prompt, Claude skill, and a ChatGPT build kit |
-| [**Anti-AI Slop**](https://github.com/storied-inc/anti-ai-slop) | A standing instruction file for AI writing tools. Names the patterns that make output read as machine-generated, including the structural tells that survive a normal edit |
+| [**Anti-AI Slop**](https://github.com/storied-inc/anti-ai-slop) | A three-file starter kit for AI writing tools: structured thinking before you prompt, a standard that names the structural tells while it writes, and a cold read before it goes |
 | [**CEO User Manual**](https://github.com/storied-inc/ceo-user-manual) | How you think, written down. Makes explicit how you decide and communicate, so your team and your AI can operate with you instead of around you. A blank spine with an evidence question in every section, a field guide, one prompt, a Claude skill, a ChatGPT kit, and the install path into your AI |
 
 Each lives in its own repository so it carries its own version history, its own issues, and its own license.
