@@ -20,13 +20,17 @@ Storied builds narrative operating systems: the language a company runs on, trea
 
 The reason to publish rather than keep them is the same reason to write them down at all. A standard is worth more when everyone at the table has read it, and the fastest way there is to hand someone the standard rather than the corrections.
 
+## Read, Use, Become
+
+- **Read:** [The Narrative](https://thenarrative.storiedinc.com), Michael Margolis's newsletter on narrative, AI, and the language companies run on
+- **Use:** [Storied AI](https://www.storiedinc.com/storied-ai) runs Storied's narrative method inside Claude and ChatGPT. In private beta
+- **Become:** [Certified Narrative Architect](https://www.storiedinc.com/maven), the path from storyteller to Narrative Architect
+
 ## License
 
 Everything here and in the linked repositories is [CC BY 4.0](LICENSE). Use it, adapt it, fold it into your own standards. Attribution is required by the license and takes one line.
 
 ---
-
-**Storied AI** runs Storied's narrative method inside Claude, so you can reach for it in the flow of work. [storiedinc.com](https://storiedinc.com)
 
 © 2026 Get Storied, Inc. Storied® is a registered mark and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
 
